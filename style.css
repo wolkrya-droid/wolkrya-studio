@@ -1,0 +1,51 @@
+/* Le petit site public de Wolkrya Studio. Trois pages, aucune dépendance, aucun suivi.
+   Volontairement séparé du thème « Manoir » du studio : ce thème est acheté, il ne se redistribue pas. */
+:root {
+  --fond: #0e0d14;
+  --fond-carte: #16151f;
+  --trait: #2a2838;
+  --texte: #e7e4f0;
+  --doux: #a9a3bd;
+  --accent: #b388ff;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  padding: 3rem 1.25rem 5rem;
+  background: var(--fond);
+  color: var(--texte);
+  font: 16px/1.7 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 46rem; margin: 0 auto; }
+header { margin-bottom: 3rem; }
+.marque {
+  display: inline-block;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  font-size: .78rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+h1 { font-size: 2rem; line-height: 1.2; margin: .6rem 0 0; }
+h2 { font-size: 1.15rem; margin: 2.5rem 0 .6rem; }
+p, li { color: var(--texte); }
+a { color: var(--accent); }
+.chapeau { color: var(--doux); font-size: 1.05rem; }
+.carte {
+  background: var(--fond-carte);
+  border: 1px solid var(--trait);
+  border-radius: 14px;
+  padding: 1.4rem 1.6rem;
+  margin: 2rem 0;
+}
+ul { padding-left: 1.2rem; }
+li { margin: .4rem 0; }
+footer {
+  margin-top: 4rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--trait);
+  color: var(--doux);
+  font-size: .9rem;
+}
+footer a { margin-right: 1rem; }
+.date { color: var(--doux); font-size: .9rem; }
